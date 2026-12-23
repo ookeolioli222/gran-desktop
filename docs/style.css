@@ -99,3 +99,16 @@ header{height:72px}.brand{font-size:18px}.brand img{width:32px}.tools{gap:7px}.g
 .wide button{aspect-ratio:43/18}
 .wide p{max-width:780px}
 @media(max-width:700px){.wide svg{width:44px;height:44px;padding:12px}.wide small{font-size:11px;bottom:6px;right:6px}}
+#reel{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:35% center;opacity:0;border-radius:0;transition:opacity .85s ease;pointer-events:none}
+#reel.playing{opacity:.94}
+.land:before{content:"";position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .85s;pointer-events:none}
+.land:has(.playing):before{opacity:1}
+.land:has(.playing):before{background:linear-gradient(90deg,#020918b0, #06112870 37%,transparent 73%),linear-gradient(0deg,#050d1e 0%,transparent 27%,transparent 72%,#020918cd)}
+#motion{font-size:14px;letter-spacing:-.08em;margin-right:4px}
+#motion[hidden]{display:none}
+@media(max-width:700px){
+ #reel{height:70%;object-position:center}
+ .land:has(.playing):before{background:linear-gradient(0deg,#050d1e 30%,#061329ab 54%,transparent 76%,#030b1ad9)}
+ .slider{gap:7px}#motion{margin:0}.track{width:26px}
+}
+@media(max-width:365px){.explore{display:none}.base{justify-content:center}}
