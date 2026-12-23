@@ -94,3 +94,8 @@ header{height:72px}.brand{font-size:18px}.brand img{width:32px}.tools{gap:7px}.g
 }
 @media(max-width:370px){.brand span{display:none}.primary,.secondary{font-size:12px}.slider{gap:6px}.actions svg{width:17px}}
 @media(prefers-reduced-motion:reduce){*,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.wide{margin-bottom:52px}
+.wide button{aspect-ratio:43/18}
+.wide p{max-width:780px}
+@media(max-width:700px){.wide svg{width:44px;height:44px;padding:12px}.wide small{font-size:11px;bottom:6px;right:6px}}

@@ -10,6 +10,12 @@ Grań brings eight widgets, six wallpapers and two color schemes to your existin
 
 ## Grań w ruchu / In motion
 
+[**Explore the website**](https://ookeolioli222.github.io/gran-desktop/) · [**Strona po polsku**](https://ookeolioli222.github.io/gran-desktop/?lang=pl)
+
+[![Ultrawide KDE desktop running Grań](docs/Desktop.jpg)](https://ookeolioli222.github.io/gran-desktop/Desktop.mp4)
+
+[**▶ Ultrawide desktop tour · 11 s**](https://ookeolioli222.github.io/gran-desktop/Desktop.mp4) · Recorded on KDE Plasma at 3440 × 1440. Edited for length and privacy, with sample labels and no audio.
+
 [![Animacja panelu, wiadomości i sesji skupienia na tle Tatr](docs/Widgets.gif)](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Widgets.mp4)
 
 [**▶ Widżety i skupienie / Widgets & focus · 12 s**](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Widgets.mp4)　·　[Pełny kadr / Still image](docs/Tatry.jpg)
