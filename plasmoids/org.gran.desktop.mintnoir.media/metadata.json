@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Multimedia",
+    "Description": "Aktualny utwór i sterowanie odtwarzaniem",
+    "Icon": "juk",
+    "Id": "org.gran.desktop.mintnoir.media",
+    "License": "CC0",
+    "Name": "Grań • Teraz gra",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

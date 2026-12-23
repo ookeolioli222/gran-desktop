@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8C80D8"/><stop offset="1" stop-color="#3E3780"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0" y1="4" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#h)"/>
+  <!-- sierp Księżyca i dwie gwiazdy -->
+  <path d="M28.0 18.33 A14 14 0 1 0 43.91 37.42 A12.5 12.5 0 0 1 28.0 18.33 Z" fill="#F4F1FF"/>
+  <circle cx="45" cy="19" r="1.7" fill="#F4F1FF" fill-opacity="0.85"/>
+  <circle cx="49" cy="27.5" r="1.1" fill="#F4F1FF" fill-opacity="0.6"/>
+</svg>

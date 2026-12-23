@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Description": "Animowana czarno-miętowa tapeta",
+    "Id": "org.gran.desktop.mintnoir",
+    "License": "CC0",
+    "Name": "Mint Noir (animowana)",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Grań — dane widżetów i minutnik
+PartOf=graphical-session.target
+[Service]
+UMask=0077
+Type=dbus
+BusName=org.gran.desktop.GranLive
+ExecStart=/usr/bin/python3 -B %h/.local/lib/gran-live/gran.py
+Restart=on-failure
+RestartSec=8
+Nice=10
+NoNewPrivileges=yes
+[Install]
+WantedBy=graphical-session.target

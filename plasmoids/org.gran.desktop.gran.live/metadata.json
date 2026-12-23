@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Pogoda, ostatnie projekty, minutnik, skupienie i energia",
+    "Icon": "preferences-system",
+    "Id": "org.gran.desktop.gran.live",
+    "License": "CC0",
+    "Name": "Grań • Dzień",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

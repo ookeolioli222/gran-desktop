@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "org.gran.desktop.tatry",
+    "Name": "Tatry • Od świtu do nocy",
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Description": "Słońce wschodzi nad granią, a po zmroku nad jeziorem wędruje księżyc.",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "CPU, RAM, dysk i wykres ruchu sieci",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.gran.desktop.mintnoir.sys",
+    "License": "CC0",
+    "Name": "Grań • System",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

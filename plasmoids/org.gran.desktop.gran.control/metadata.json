@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.gran.desktop.gran.control",
+    "Name": "Grań • Centrum sterowania",
+    "Icon": "view-media-equalizer",
+    "Version": "1.0",
+    "Category": "System Information",
+    "License": "GPL-3.0-or-later",
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

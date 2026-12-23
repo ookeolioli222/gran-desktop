@@ -1,0 +1,21 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Application Launchers",
+    "Description": "Menu Start z kaflami w stylu Mint Noir",
+    "Icon": "start-here-kde",
+    "Id": "org.gran.desktop.mintnoir.menu",
+    "License": "CC0",
+    "Name": "Grań • Start",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.launchermenu"
+  ]
+}

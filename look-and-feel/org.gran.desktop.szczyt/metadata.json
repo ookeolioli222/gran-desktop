@@ -1,0 +1,5 @@
+{
+ "KPackageStructure":"Plasma/LookAndFeel",
+ "KPlugin":{"Authors":[{"Name":"Oliwier"}],"Description":"Grań nad jeziorem • animacja uruchamiania KDE","Id":"org.gran.desktop.szczyt","Name":"Grań • Szczyt","License":"CC0","Version":"1.0"},
+ "X-Plasma-API-Minimum-Version":"6.0"
+}

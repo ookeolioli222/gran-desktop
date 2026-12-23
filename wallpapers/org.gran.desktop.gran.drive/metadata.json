@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "org.gran.desktop.gran.drive",
+    "Name": "Grań • F-TYPE / Nocny przejazd",
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Description": "F-TYPE · Storm, tunnel & alpine sunrise",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

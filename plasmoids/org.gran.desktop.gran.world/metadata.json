@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Online Services",
+    "Description": "Fakty, Cyber i Bug Bounty",
+    "Icon": "internet-news-reader",
+    "Id": "org.gran.desktop.gran.world",
+    "License": "CC0",
+    "Name": "Grań • Świat",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

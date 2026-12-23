@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "Duży zegar, faza Księżyca i linia postępu dnia",
+    "Icon": "clock",
+    "Id": "org.gran.desktop.mintnoir.clock",
+    "License": "CC0",
+    "Name": "Grań • Zegar",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Description": "Animowana kolorowa zorza z unoszącymi się iskierkami",
+    "Id": "org.gran.desktop.aurora",
+    "License": "CC0",
+    "Name": "Aurora (animowana)",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

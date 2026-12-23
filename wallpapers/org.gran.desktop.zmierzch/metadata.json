@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Description": "Spokojne góry o zmierzchu z przepływającą mgłą",
+    "Id": "org.gran.desktop.zmierzch",
+    "License": "CC0",
+    "Name": "Zmierzch (animowana)",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

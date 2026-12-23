@@ -1,0 +1,15 @@
+[Unit]
+Wants=gran-live.service
+After=gran-live.service
+Description=Grań — centrum sterowania
+PartOf=graphical-session.target
+After=plasma-powerdevil.service
+[Service]
+UMask=0077
+Type=dbus
+BusName=org.gran.desktop.GranControl
+ExecStart=/usr/bin/python3 %h/.local/lib/gran-control/control.py
+Restart=on-failure
+RestartSec=10
+[Install]
+WantedBy=graphical-session.target

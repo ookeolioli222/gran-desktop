@@ -1,0 +1,21 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Oliwier"
+      }
+    ],
+    "Category": "Tasks",
+    "Description": "Animowany dock w stylu Mint Noir: powiększanie ikon, podskakiwanie przy uruchamianiu, kosz",
+    "Icon": "preferences-system-windows",
+    "Id": "org.gran.desktop.mintnoir.dock",
+    "License": "CC0",
+    "Name": "Grań • Dock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": [
+    "org.kde.plasma.multitasking"
+  ]
+}
