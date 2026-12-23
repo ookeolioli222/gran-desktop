@@ -1,7 +1,32 @@
 # Grań Desktop
-**Made by Oliwier · KDE Plasma 6 · Polski / English**
 
-![Grań Drive with sample desktop widgets](Preview.png)
+**KDE Plasma 6  ·  Debian 13  ·  PL / EN  ·  Made by Oliwier**
+
+[**Pobierz Grań 1.0 / Download ZIP · 1.13 GB**](https://github.com/ookeolioli222/gran-desktop/releases/download/v1.0.0/Gran-Desktop-1.0.zip)　·　[Instalacja](#polski)　·　[Installation](#english)　·　[SHA-256](https://github.com/ookeolioli222/gran-desktop/releases/download/v1.0.0/SHA256SUMS)
+
+Grań łączy osiem widżetów KDE, sześć tapet i dwa schematy kolorów. Z centrum sterowania wyciszysz mikrofon, zmienisz profil zasilania i uruchomisz skupienie. Gdy zaczynasz sesję, minutnik przesuwa się na środek, a tło lekko ciemnieje.
+
+Grań brings eight widgets, six wallpapers and two color schemes to your existing Plasma desktop. Adjust audio and power from one panel, follow regional headlines or start a focus session. The timer moves to the center while the wallpaper dims.
+
+## Grań w ruchu / In motion
+
+[![Animacja panelu, wiadomości i sesji skupienia na tle Tatr](docs/Widgets.gif)](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Widgets.mp4)
+
+[**▶ Widżety i skupienie / Widgets & focus · 12 s**](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Widgets.mp4)　·　[Pełny kadr / Still image](docs/Tatry.jpg)
+
+Nagranie pokazuje działające komponenty Grań na przykładowych danych. Projekty, nagłówki i odczyty sprzętu są demonstracyjne.  
+This recording runs the Grań components with sample projects, headlines and device readings.
+
+## F-TYPE / Drive
+
+[![Grań Drive with clock, system and media widgets](Preview.png)](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Drive.mp4)
+
+[**▶ Cztery ujęcia / Four scenes · 16 s**](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Drive.mp4)
+
+[![Nocny przejazd, górski świt i mokra nawierzchnia](docs/Scenes.jpg)](https://github.com/ookeolioli222/gran-desktop/raw/refs/heads/main/docs/Drive.mp4)
+
+Na baterii tapeta korzysta z lżejszego filmu. Odtwarzanie zatrzymuje się po zasłonięciu pulpitu.  
+Drive switches to a lighter video on battery and pauses when the desktop is covered. [Car model by royjang · CC BY 4.0 · adaptations and credits](CREDITS.md)
 
 ## Polski
 
