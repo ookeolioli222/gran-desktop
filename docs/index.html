@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grań Desktop — Animated wallpapers and widgets for KDE Plasma 6</title>
+<meta name="description" content="Explore Grań Desktop by Oliwier. Six animated wallpapers, eight widgets and a control center for KDE Plasma 6 on Debian 13.">
+<meta name="theme-color" content="#061027">
+<meta property="og:image" content="https://ookeolioli222.github.io/gran-desktop/night.webp">
+<link rel="icon" href="mark.svg"><link rel="preload" as="image" href="night.webp">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12Z" fill="currentColor"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.35.95.1-.75.4-1.26.74-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+</svg>
+<main>
+<section id="home" class="hero">
+<div class="land" aria-hidden="true"><img src="night.webp" class="show" alt=""><img src="peaks.webp" alt=""><img src="drive.webp" alt=""><div class="stars"></div></div>
+<header class="wrap">
+<a class="brand" href="#home"><img src="mark.svg" alt="">Grań <span>Desktop</span></a>
+<nav><a href="#home" data-pl="Start">Overview</a><a href="#demos" data-pl="Nagrania">Demos</a><a href="#install" data-pl="Instalacja">Installation</a></nav>
+<div class="tools"><button id="en" aria-pressed="true" lang="en">EN</button><span>/</span><button id="pl" aria-pressed="false" lang="pl">PL</button><a class="git" href="https://github.com/ookeolioli222/gran-desktop" aria-label="GitHub"><svg><use href="#git"/></svg><span>GitHub</span></a></div>
+</header>
+<div class="wrap intro">
+<div class="eyebrow">KDE Plasma 6 <b>·</b> Debian 13</div>
+<h1>Grań<span>.</span></h1>
+<p data-pl="Sześć animowanych tapet, osiem widżetów i jedno centrum sterowania dla Twojego pulpitu KDE.">Six animated wallpapers, eight widgets and one control center for your KDE desktop.</p>
+<div class="actions"><a class="primary" href="https://github.com/ookeolioli222/gran-desktop/releases/download/v1.0.0/Gran-Desktop-1.0.zip"><svg><use href="#down"/></svg><span data-pl="Pobierz Grań">Download Grań</span></a>
+<button class="secondary" data-video="Widgets"><svg><use href="#play"/></svg><span data-pl="Zobacz demo">Watch demo</span></button></div>
+<div class="version">v1.0.0 <i></i> ZIP <i></i> 1.13 GB</div>
+</div>
+<div class="wrap base">
+<a href="#demos" class="explore"><svg><use href="#arrow"/></svg><span data-pl="Odkryj Grań">Explore</span></a>
+<div class="slider"><span id="name" aria-live="polite">Tatry</span><span id="index">01</span><div class="track"><div></div></div><span>03</span><button id="prev" aria-label="Previous wallpaper" data-label="Poprzednia tapeta"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="Next wallpaper" data-label="Następna tapeta"><svg><use href="#arrow"/></svg></button></div>
+</div></section>
+<section class="wrap section" id="demos">
+<div class="eyebrow" data-pl="Nagrania">Demos</div>
+<h2 data-pl="Grań w ruchu">Grań in motion</h2>
+<div class="grid">
+<article><button data-video="Widgets" aria-label="Play widget demo" data-label="Odtwórz prezentację widżetów"><img loading="lazy" src="Tatry.jpg" alt=""><svg><use href="#play"/></svg><small>0:12</small></button>
+<h3 data-pl="Od sterowania do skupienia">From controls to focus</h3>
+<p data-pl="Zmień profil zasilania, przejrzyj nagłówki i rozpocznij sesję. Minutnik przesunie się na środek, a tapeta przygaśnie. Nagranie pokazuje przykładowe dane.">Adjust power, catch the headlines and start a focus session. The timer moves to the center as the wallpaper dims. Recorded with sample data.</p></article>
+<article><button data-video="Drive" aria-label="Play Drive demo" data-label="Odtwórz prezentację Drive"><img loading="lazy" src="drive.webp" alt=""><svg><use href="#play"/></svg><small>0:16</small></button>
+<h3 data-pl="Drive · F-TYPE w górach">Drive · F-TYPE in the mountains</h3>
+<p data-pl="Cztery ujęcia z trasy przez deszcz i górskie przełęcze. Na baterii Grań wybiera lżejszą wersję filmu. Gdy okna zasłonią pulpit, film się zatrzymuje.">Follow the F-TYPE through rain and mountain passes in four shots. Drive switches to a lighter video on battery and pauses when windows cover the desktop.</p></article>
+</div></section>
+<section class="wrap section" id="install">
+<div class="eyebrow" data-pl="Instalacja">Installation</div>
+<h2 data-pl="Zainstaluj Grań">Install Grań</h2>
+<p data-pl="Pobierz pełne archiwum ZIP i rozpakuj je. W sesji KDE otwórz terminal w katalogu gran-desktop. Uruchom instalator jako zwykły użytkownik.">Download the full ZIP and extract it. In your KDE session, open a terminal in the gran-desktop folder and run the installer as your regular user.</p>
+<div class="command"><code>./install.sh</code><button id="copy" data-pl="Kopiuj">Copy</button></div>
+<p data-pl="W trybie edycji pulpitu wybierz „Dodaj widżety” i wyszukaj Grań. Tapetę wybierzesz w ustawieniach pulpitu.">Open Add Widgets in desktop edit mode and search for Grań. Choose a wallpaper in Desktop Settings.</p>
+<div class="actions"><a class="primary" href="https://github.com/ookeolioli222/gran-desktop/releases/download/v1.0.0/Gran-Desktop-1.0.zip"><svg><use href="#down"/></svg><span data-pl="Pobierz Grań">Download Grań</span></a><a class="guide" href="https://github.com/ookeolioli222/gran-desktop#dependencies" data-pl="Wymagania i instrukcja ↗">Requirements & guide ↗</a></div>
+</section>
+</main>
+<footer class="wrap"><span data-pl="Grań Desktop · Autor — Oliwier">Grań Desktop · Made by Oliwier</span><a href="https://github.com/ookeolioli222/gran-desktop/blob/main/CREDITS.md" data-pl="Autorzy i licencje">Credits & licenses</a></footer>
+<dialog aria-label="Grań Desktop"><form method="dialog"><button aria-label="Close" data-label="Zamknij">×</button></form><video controls playsinline preload="none"></video></dialog>
+</body></html>
